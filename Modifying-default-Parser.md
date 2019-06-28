@@ -24,7 +24,8 @@ import Parser from 'config/parser';
 
 // coffeescript parser
 import 'coffeescript/register';
-Parser.setParser('coffee', Parser.jsParser);
+// once registered we use regular json parser to load
+Parser.setParser('coffee', Parser.getParser('js'));
 
 // custom yaml parser
 import { safeLoad } from 'yaml-parser';
