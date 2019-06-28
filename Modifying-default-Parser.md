@@ -1,8 +1,9 @@
-# Using an Alternative Parser
+# Modifying default Parser
 
 Using `NODE_CONFIG_PARSER` you can provide `node-config` with an alternative path from which to load the parser definitions and file types resolution order.
 
 You'll need to create a new file which imports from `config/parser` and exports the same `Parser` object after modifications. 
+
 Modifying the default parser is done using the following methods:
 - [getParser](#getparserextension)
 - [setParser](#setparserextension-parser)
@@ -38,6 +39,9 @@ Parser.setParser('yaml', yamlParser);
 // Hocon parser
 import hoconParser from 'hocon-parser';
 Parser.setParser('hocon', (filename, content) => hoconParser(content));
+
+// override json parser so json files are parsed as json5
+Parser.setParser('json', Parser.getParser('json5'));
 
 export default Parser;  // must be exported!
 ```
