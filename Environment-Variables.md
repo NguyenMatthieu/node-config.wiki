@@ -96,6 +96,28 @@ var config = require('config');
 console.log('NODE_APP_INSTANCE: ' + config.util.getEnv('NODE_APP_INSTANCE'));
 ```
 
+## NODE_CONFIG_PARSER
+
+This contains the path to a file which provides an alternative parser to be used when reading and parsing configuration files. It can be either an absolute path or a path relative to `NODE_CONFIG_DIR`.
+
+An alternative parser module must return a modified version of `config/parser`.
+
+```
+const ini = require('ini');
+const Parser = require('config/parser');
+Parser.setParser('ini', (filename, content) => ini.parse(content));
+Parser.setFilesOrder(['js', 'json', 'yml', 'yaml', 'ini']);
+module.exports = Parser;  // must be exported!
+```
+
+The current value of `NODE_CONFIG_PARSER` is available in `config.util.getEnv()`:
+
+```
+process.env.NODE_CONFIG_PARSER = '/path/to/custom/parser';
+var config = require('config');
+console.log('NODE_CONFIG_PARSER: ' + config.util.getEnv('NODE_CONFIG_PARSER'));
+```
+
 ## ALLOW_CONFIG_MUTATIONS
 
 If this environment variable contains anything, then mutations of the configuration object are allowed.  This is for edge cases such as testing, where it is important to mutate configurations for different scenarios within the same execution.
