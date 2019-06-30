@@ -1,4 +1,4 @@
-# Modifying default Parser
+# Modifying the Configuration Files Parser
 
 Using `NODE_CONFIG_PARSER` you can provide `node-config` with an alternative path from which to load the parser definitions and file types resolution order.
 
