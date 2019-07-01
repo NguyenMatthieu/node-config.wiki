@@ -137,7 +137,7 @@ module.exports = Parser;
 </table>
 
 ```
-// make sure json5 files in resulted before json files
+// make sure json5 files are resulted before json files
 Parser.setFilesOrder('json5', Parser.getFilesOrder('json')); 
 ```
 
