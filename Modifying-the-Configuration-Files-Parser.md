@@ -79,7 +79,7 @@ Note that last defined parser automatically gets priority over previous file typ
 <br><br>
 <table>
 <tr><th>param</th><th>type</th><th>description</th></tr>
-<tr><td>filename</td><td>string</td><td>an absolute path to a configuration file</td></tr>
+<tr><td>filename</td><td>string</td><td>an absolute path to the configuration file</td></tr>
 <tr><td>content</td><td>string</td><td>string content of the configuration file</td></tr>
 </table>
 
@@ -147,7 +147,7 @@ Used internally to match and execute a parser according to `filename`'s extracte
 
 <table>
 <tr><th>param</th><th>type</th><th>description</th></tr>
-<tr><td>filename</td><td>string</td><td>an absolute path to a configuration file</td></tr>
+<tr><td>filename</td><td>string</td><td>an absolute path to the configuration file</td></tr>
 <tr><td>content</td><td>string</td><td>string content of the configuration file</td></tr>
 </tr>
 </table>
