@@ -2,7 +2,7 @@
 
 Using `NODE_CONFIG_PARSER` you can provide `node-config` with an alternative path from which to load the parser definitions and file types resolution order.
 
-You'll need to create a new file which imports from `config/parser` and exports the same `Parser` object after modifications. 
+You'll need to create a new file which imports from `config/parser` and exports the same `Parser` object after applying modifications. 
 
 Modifying the default parser is done using the following methods:
 - [getParser](#getparserextension)
