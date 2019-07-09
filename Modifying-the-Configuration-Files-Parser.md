@@ -69,8 +69,8 @@ Sets the parser for a given `extension`.
 
 Both `filename` and `content` are provided to support both use cases, but normally you will only use one of the two. `filename` to file types which are required, such as `coffee` and `ts` files, while `content` can be used by any string parser available to you. (`ini`, `hocon` or you own custom parser, you name it!)
 
-Note that last defined parser automatically gets priority over previous file types in the resolution order.
-`setFileOrder` can be used to override default file resolution order heuristics.
+Note that when adding support for a previously unknown file extension it is automatically appended to the files resolution 
+order, giving it priority over all other file types in the resolution order, while existing exntesions keep their previous resolution order. `setFileOrder` can be used to override default file resolution order heuristics.
 
 <table>
 <tr><th>param</th><th>type</th><th>description</th></tr>
