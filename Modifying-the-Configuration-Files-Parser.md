@@ -67,7 +67,7 @@ module.exports = Parser;
 
 Sets the parser for a given `extension`.
 
-Both `filename` and `content` are provided to support both use cases, but normally you will only use one to the two. `filename` to file types which are required, such as `coffee` and `ts` files, while `content` can be used by any string parser available to you. (`ini`, `hocon` or you own custom parser, you name it!)
+Both `filename` and `content` are provided to support both use cases, but normally you will only use one of the two. `filename` to file types which are required, such as `coffee` and `ts` files, while `content` can be used by any string parser available to you. (`ini`, `hocon` or you own custom parser, you name it!)
 
 Note that last defined parser automatically gets priority over previous file types in the resolution order.
 `setFileOrder` can be used to override default file resolution order heuristics.
