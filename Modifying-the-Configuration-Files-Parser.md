@@ -71,6 +71,7 @@ Both `filename` and `content` are provided to support both use cases, but normal
 
 Note that when adding support for a previously unknown file extension it is automatically appended to the files resolution 
 order, giving it priority over all other file types in the resolution order, while existing exntesions keep their previous resolution order. 
+
 `setFileOrder` can be used to override default file resolution order heuristics.
 
 <table>
