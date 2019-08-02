@@ -6,7 +6,9 @@ process.env["NODE_CONFIG_DIR"] = __dirname + "/configDir/";
 const config = require("config");
 ```
 
-```$NODE_CONFIG_DIR``` can be a full path from your root directory, or a relative path from the process if the value begins with ```./``` or ```../```.
+```$NODE_CONFIG_DIR``` can be a full path from your root directory, or a relative path from the process if the value begins with ```./``` or ```../```. 
+
+Multiple directories can be configured as well, splitting it using `:` (on Linux/Mac) or `;` (on Windows), or for cross-platform development with the [path delimiter](https://nodejs.org/api/path.html#path_path_delimiter). This results in `process.env["NODE_CONFIG_DIR"] = __dirname + "/configDir/" + require('path').delimiter + __dirname + "/configDir2/"`;
 
 ## File Load Order
 
