@@ -6,7 +6,7 @@ Several checks are made to make sure that `NODE_ENV` and `NODE_APP_INSTANCE` val
 
 ###  NODE_ENV value of '{NODE_ENV}' did not match any deployment config file names.
 
-If `NODE_ENV` is set in the environment, we check if there is any file matching that name in the `config/` directory containing valid syntax. You can create a file with the name matching the desired `NODE_ENV` value: `{NODE_ENV}.json` and include the contents '{}', which is an empty valid JSON object.
+If `NODE_ENV` is set in the environment, we check if there is any file matching that name in the `config/` directory containing valid syntax. You can create a file with the name matching the desired `NODE_ENV` value: `{NODE_ENV}.json` and include the contents '{}', which is an empty valid JSON object. If you are using YAML based config files, the file `{NODE_ENV}.yml` must not be empty, place a comment or any valid YAML syntax in the file.
 
 This could also indicate a problem with specifying your [configuration directory or the file load order](https://github.com/lorenwest/node-config/wiki/Configuration-Files).
 
