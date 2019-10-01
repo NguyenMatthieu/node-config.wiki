@@ -23,7 +23,7 @@ Here is the scenario we'll be configuring:
 * [git-crypt](https://github.com/AGWA/git-crypt.git) is installed.
 	* On OS X : ```brew install git-crypt```
 	* On Ubuntu / Debian (since 16.04 LTS) ```sudo apt-get install git-crypt```
-	* On other systems: [https://github.com/AGWA/git-crypt/blob/master/INSTALL.md]()
+	* On other systems: https://github.com/AGWA/git-crypt/blob/master/INSTALL.md
 * Your project is using git, your working copy is clean, and you haven't committed any sensitive information to it yet.
 	* If you *have* accidentally committed sensitive information to your repository, you'll need to clean it using [bfg repo cleaner](https://rtyley.github.io/bfg-repo-cleaner/).
 * You have [GnuPG](https://www.gnupg.org/) installed.
