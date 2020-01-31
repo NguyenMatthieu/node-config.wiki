@@ -77,6 +77,8 @@ The following file formats are supported, recognized by their file extension.
 
 All ```//``` and ```/* ... */``` style comments are removed before file loading, allowing you to add comments to file formats such as .json that don't natively support comments.
 
+NOTE: some of below parsers do not come as part of `node-config` release. Therefore they must be manually installed to `package.json`.
+
 ### Javascript Object Notation - .json
 
 Files ending in ```.json``` are parsed in JSON format.  Example:
@@ -117,7 +119,7 @@ Files ending in ```.json5``` are parsed in [JSON5](http://json5.org/) format.  E
 }
 ```
 
-The .json5 parser is dependency of node-config. This is the only custom file format which doesn't require you to add it as a dependency to application.
+**The .json5 parser is dependency of node-config.** This is the only custom file format which doesn't require you to add it as a dependency to application.
 
 ### Human JSON - .hjson
 
@@ -142,11 +144,11 @@ Files ending in ```.hjson``` are parsed in [Hjson](http://laktak.github.io/hjson
 }
 ```
 
-The .hjson parser is not a dependency of node-config.  The `dependencies` section of your application's `package.json` file must contain the ```hjson``` module in order to read and parse .hjson files.
+**The .hjson parser is not a dependency of node-config.**  The `dependencies` section of your application's `package.json` file must contain the ```hjson``` module in order to read and parse .hjson files.
 
 ### Yaml ain't Markup Language - .yaml
 
-Files ending in ```.yaml``` or ```.yml``` are parsed in YAML format.  Node-config doesn't include a YAML library, and beware there are some good ones and some not-so-good ones out there.  If no global ```Yaml``` variable is available, node-config will attempt to load a good one ([js-yaml](https://github.com/nodeca/js-yaml)).  Example:
+Files ending in ```.yaml``` or ```.yml``` are parsed in YAML format. **Node-config doesn't include a YAML library**, and beware there are some good ones and some not-so-good ones out there.  If no global ```Yaml``` variable is available, node-config will attempt to load a good one ([js-yaml](https://github.com/nodeca/js-yaml)).  Example:
 
 ```yaml
 // Customer module configs
@@ -187,7 +189,7 @@ module.exports =
       initialDays: 1 
 ```
 
-CoffeeScript is not a dependency of node-config.  The `dependencies` section of your application's `package.json` file must contain coffee-script in order to read CoffeeScript configuration files.
+**CoffeeScript is not a dependency of node-config.**  The `dependencies` section of your application's `package.json` file must contain coffee-script in order to read CoffeeScript configuration files.
 
 ### CoffeeScript Object Notation - .cson
 
@@ -215,7 +217,7 @@ Files ending in ```.cson``` are loaded and parsed in CoffeeScript object notatio
 }
 ```
 
-CSON is not a dependency of node-config.  The `dependencies` section of your application's `package.json` file must contain the ```cson``` module in order to read CoffeeScript object notation configuration files.
+**CSON is not a dependency of node-config.**  The `dependencies` section of your application's `package.json` file must contain the ```cson``` module in order to read CoffeeScript object notation configuration files.
 
 
 ### Properties file format - .properties
@@ -229,7 +231,7 @@ Customer.dbConfig.port = 5984
 ```
 Every configuration would end up being a string, but that's not particularly troublesome in javascript.
 
-The .properties parser is not a dependency of node-config.  The `dependencies` section of your application's `package.json` file must contain the ```properties``` module in order to read and parse .properties files.
+**The .properties parser is not a dependency of node-config.**  The `dependencies` section of your application's `package.json` file must contain the ```properties``` module in order to read and parse .properties files.
 
 ### TOML file format - .toml
 
@@ -240,7 +242,7 @@ Files ending in ```.toml``` are loaded and parsed in TOML (Tom's Obvious, Minima
 host = "localhost"
 port = 5984
 ```
-The .toml parser is not a dependency of node-config.  The `dependencies` section of your application's `package.json` file must contain the ```toml``` module in order to read and parse .toml files.
+**The .toml parser is not a dependency of node-config.**  The `dependencies` section of your application's `package.json` file must contain the ```toml``` module in order to read and parse .toml files.
 
 ### Typescript - .ts
 
@@ -265,7 +267,7 @@ export default {
 
 See [Typescript testing files](../tree/master/test/x-config-ts) for more examples.
 
-Typescript is not a dependency of node-config.  The `dependencies` section of your application's `package.json` file must contain typescript in order to read Typescript configuration files.
+**Typescript is not a dependency of node-config.**  The `dependencies` section of your application's `package.json` file must contain typescript in order to read Typescript configuration files.
 
 ### Extensible Markup Language - .xml
 
@@ -288,4 +290,4 @@ Files ending in ```.xml``` are parsed in XML format. Example:
 </config>
 ```
 
-The `dependencies` section of your application's `package.json` file must contain x2js in order to read XML configuration files.
+**The `dependencies` section of your application's `package.json` file must contain x2js in order to read XML configuration files.**
