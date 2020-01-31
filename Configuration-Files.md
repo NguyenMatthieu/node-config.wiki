@@ -77,7 +77,7 @@ The following file formats are supported, recognized by their file extension.
 
 All ```//``` and ```/* ... */``` style comments are removed before file loading, allowing you to add comments to file formats such as .json that don't natively support comments.
 
-NOTE: some of below parsers do not come as part of `node-config` release. Therefore they must be manually installed to `package.json`.
+**NOTE**: some of below parsers do not come as part of `node-config` release. Therefore they must be manually installed to `package.json`. In case you don't install it, you will likely receive this error message: `No configurations found in configuration directory: {yourconfigdir}`.
 
 ### Javascript Object Notation - .json
 
