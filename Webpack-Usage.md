@@ -71,6 +71,9 @@ If you have things in the config that you do not want to publish to the front en
 
 Alternatively you could use [lodash](https://github.com/lodash/lodash) `pick` or `omit` to control what data is written to the file.
 
+**_Important Notice for Users of Create-React-App_**
+The best option for CRA users is this option. The default webpack config for CRA is only allows you to alias files from '/src/' not '/build'. Make this change and it'll function properly.
+
 # Option 4
 Another solution is to take advantage of the [`NODE_CONFIG` environment variable](https://github.com/lorenwest/node-config/wiki/Environment-Variables#node_config) with `webpack.DefinePlugin`.  With this method you **CAN** still use `get()`.
 
