@@ -91,3 +91,16 @@ const webpackConfig = {
 };
 ```
 
+# Option 5
+If you're using `node-config` for node.js backend application, you can simply [add it to externals](https://webpack.js.org/configuration/externals/), and read the config at the runtime. This will also allow usage of environment variables or local configuration files, if bundling them is not an option for your app.
+You will have to add the config files and `node-config` package to the bundle though.
+
+```js
+module.exports = {
+  // ...
+  externals: {
+    'config': 'config',
+  }
+};
+```
+
