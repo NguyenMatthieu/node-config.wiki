@@ -165,11 +165,13 @@ Customer:
 
 The `dependencies` section of your application's `package.json` file must contain the yaml parser, and `js-yaml` is the suggested parser.
 
-### JavaScript module - .js
+### CommonJS JavaScript module - .js, .cjs
 
-Files ending in ```.js``` are loaded and run as a JavaScript module.  The module must export the configuration object.  JavaScript modules support the ability to have "deferred" and "raw" values.
+Files ending in ```.js``` and ```.cjs``` (as of `3.4.0`) are loaded and run as a CommonJS JavaScript module.  The module must export the configuration object.  JavaScript modules support the ability to have "deferred" and "raw" values.
 
-See [Special features for JavaScript configuration files](https://github.com/lorenwest/node-config/wiki/Special-features-for-JavaScript-configuration-files) for details. 
+See [Special features for JavaScript configuration files](https://github.com/lorenwest/node-config/wiki/Special-features-for-JavaScript-configuration-files) for details.
+
+Please note that loading files as [ESM](https://nodejs.org/api/esm.html) is not yet supported. So `.mjs` and `.js` when `"type":"module"` or `--experimental-modules` will not work.
 
 ### CoffeeScript module - .coffee
 
