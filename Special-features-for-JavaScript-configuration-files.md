@@ -1,6 +1,8 @@
-Files ending in ```.js``` are loaded and run as a JavaScript module.  The module must export the configuration object. Some folks appreciate the ability to compute configurations, others feel it's not the right thing to do.  It's nice to live in a world with choice.  
+Files ending in ```.js``` and ```.cjs``` (as of `3.4.0`) are loaded and run as a CommonJS JavaScript module.  The module must export the configuration object. Some folks appreciate the ability to compute configurations, others feel it's not the right thing to do.  It's nice to live in a world with choice.  
 
 JavaScript modules support the ability to have "deferred" and "raw" values.
+
+Loading files as [ESM](https://nodejs.org/api/esm.html) is not yet supported. So `.mjs` or `.js` when `"type":"module"` or `--experimental-modules` will not work.
 
 ## Deferred values in JavaScript configuration files 
 
