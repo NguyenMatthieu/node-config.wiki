@@ -53,9 +53,9 @@ console.log('NODE_CONFIG_DIR: ' + config.util.getEnv('NODE_CONFIG_DIR'));
 
 ## NODE_CONFIG
 
-This allows you to override any configuration from the command line or shell environment.  The ```NODE_CONFIG``` environment variable must be a JSON formatted string.  Any configurations contained in this will override the configurations found and merged from the config files.
+This allows you to support configuration from the command line or shell environment.  The ```NODE_CONFIG``` environment variable must be a JSON formatted string.  Note that "custom environment variables" described above override this.
 
-If ```NODE_CONFIG``` is supplied both from the O/S environment _and_ the command line, they'll both be used with command line values favored over O/S environment values.  
+If ```NODE_CONFIG``` is supplied both from the OS environment _and_ the command line, they'll both be used with command line values favored over OS environment values.  
 
 Example:
 
