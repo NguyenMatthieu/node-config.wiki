@@ -248,6 +248,8 @@ port = 5984
 
 ### Typescript - .ts
 
+⚠️ Use of ```.ts``` files will silently break your source maps for popular libraries like `jest`. Contributions to fix this issue are welcome [here](https://github.com/lorenwest/node-config/issues/530)
+
 Files ending in ```.ts``` are loaded and run as Typescript modules.
 Example .ts configuration file:
 
